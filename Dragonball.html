@@ -4,8 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dragon Ball Universe</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="dragonball-theme">
     <header>
         <h1>🐉 Dragon Ball Universe 🐉</h1>
         <nav>
@@ -21,7 +22,7 @@
             <h2>Bem-vindo ao Universo Dragon Ball!</h2>
             <p>Entre no mundo épico de Goku e seus amigos, onde a aventura nunca termina e os limites são sempre superados!</p>
             
-            <img src="https://i.imgur.com/2EAByzg.jpeg" alt="Dragon Ball" width="300" height="400">
+                        <img src="https://i.imgur.com/2EAByzg.jpeg" alt="Dragon Ball" width="300" height="400" class="float-animation">
             
             <h3>As Esferas do Dragão</h3>
             <p>Sete esferas místicas que, quando reunidas, invocam o dragão Shenlong capaz de realizar qualquer desejo!</p>
@@ -30,7 +31,7 @@
         <section id="personagens">
             <h2>Guerreiros Lendários</h2>
             
-            <article>
+            <article class="special-hover">
                 <h3>🥋 Son Goku</h3>
                 <p>Raça: Saiyajin</p>
                 <p>O protagonista da série, um guerreiro puro de coração que sempre busca se tornar mais forte para proteger seus amigos e a Terra.</p>
@@ -121,6 +122,45 @@
                 <li><strong>Teletransporte</strong> - Movimentação instantânea</li>
                 <li><strong>Fusão</strong> - União de dois guerreiros em um</li>
             </ol>
+        </section>
+
+        <section>
+            <h2>Cadastro de Guerreiro</h2>
+            <form>
+                <label for="nome-guerreiro">Nome do Guerreiro:</label><br>
+                <input type="text" id="nome-guerreiro" name="nome-guerreiro" required><br><br>
+                
+                <label for="email-guerreiro">Email:</label><br>
+                <input type="email" id="email-guerreiro" name="email-guerreiro" required><br><br>
+                
+                <label for="raca">Raça:</label><br>
+                <input type="radio" id="humano" name="raca" value="humano">
+                <label for="humano">Humano</label><br>
+                <input type="radio" id="saiyajin" name="raca" value="saiyajin">
+                <label for="saiyajin">Saiyajin</label><br>
+                <input type="radio" id="namekuseijin" name="raca" value="namekuseijin">
+                <label for="namekuseijin">Namekuseijin</label><br><br>
+                
+                <label for="tecnica-favorita">Técnica Favorita:</label><br>
+                <select id="tecnica-favorita" name="tecnica-favorita">
+                    <option value="kamehameha">Kamehameha</option>
+                    <option value="makankosappo">Makankosappo</option>
+                    <option value="big-bang">Big Bang Attack</option>
+                    <option value="masenko">Masenko</option>
+                </select><br><br>
+                
+                <label for="nivel-poder">Nível de Poder (1-9000+):</label><br>
+                <input type="number" id="nivel-poder" name="nivel-poder" min="1" max="9000"><br><br>
+                
+                <label for="historia">Sua História como Guerreiro:</label><br>
+                <textarea id="historia" name="historia" rows="4" cols="50" placeholder="Conte sua jornada..."></textarea><br><br>
+                
+                <input type="checkbox" id="treino" name="treino" value="sim">
+                <label for="treino">Desejo participar dos treinamentos especiais</label><br><br>
+                
+                <input type="submit" value="Registrar Guerreiro">
+                <input type="reset" value="Limpar Formulário">
+            </form>
         </section>
     </main>
 
